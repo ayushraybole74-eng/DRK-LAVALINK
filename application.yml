@@ -9,6 +9,7 @@ lavalink:
 
   server:
     password: "${LAVALINK_SERVER_PASSWORD}"
+    trackStuckThresholdMs: 60000
     sources:
       youtube: false
       bandcamp: false
