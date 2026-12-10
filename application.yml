@@ -27,11 +27,11 @@ plugins:
     allowDirectPlaylistIds: true
     clients:
       - MUSIC
+      - TVHTML5_SIMPLY
       - WEB
       - MWEB
-      - ANDROID_MUSIC
       - WEBEMBEDDED
-      - TVHTML5_SIMPLY
+      - ANDROID_MUSIC
 
 logging:
   level:
