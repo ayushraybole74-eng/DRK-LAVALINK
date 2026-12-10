@@ -29,8 +29,7 @@ plugins:
       - WEB
       - MWEB
       - WEBEMBEDDED
-      - ANDROID_MUSIC
-      - TVHTML5_SIMPLY
+      - ANDROID_VR
       - MUSIC
 
 logging:
