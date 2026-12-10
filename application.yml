@@ -30,6 +30,12 @@ plugins:
       - ANDROID_MUSIC
       - WEBEMBEDDED
       - MUSIC
+      - TVHTML5EMBEDDED
+    TVHTML5EMBEDDED:
+      playlistLoading: false
+      videoLoading: false
+      searching: false
+      playback: true
 
 logging:
   level:
